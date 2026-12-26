@@ -81,3 +81,7 @@ url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='72' heigh
 .fhero{padding-top:28px}.fhero h1{font-size:clamp(30px,4.6vw,52px)}
 .story{max-width:680px}.story h2{margin:34px 0 8px;color:var(--g)}.story h2:first-child{margin-top:0}.story p{max-width:58ch}.story .btn{margin-top:28px}
 .photo:has(img){padding:0;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover}
+.links{display:flex;align-items:center;gap:18px;font-weight:700}.links a:not(.btn){text-decoration:none}
+.fl{display:inline-flex;align-items:center;gap:6px}.fl[aria-current]{color:var(--g)}
+.flinks{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-bottom:12px;font-weight:700}
+@media(max-width:760px){.links .hide{display:none}.links{gap:14px}}
